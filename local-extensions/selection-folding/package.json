@@ -1,0 +1,24 @@
+{
+  "name": "selection-folding",
+  "displayName": "选区折叠快捷键",
+  "description": "有选区时递归折叠或展开选中的代码块，无选区时处理整个文件。",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "contributes": {
+    "commands": [
+      {
+        "command": "selectionFolding.fold",
+        "title": "折叠选区内的代码块或整个文件"
+      },
+      {
+        "command": "selectionFolding.unfold",
+        "title": "展开选区内的代码块或整个文件"
+      }
+    ]
+  }
+}

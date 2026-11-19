@@ -1,0 +1,34 @@
+{
+  "iferrparam": {
+    "prefix": "iferrparam",
+    "body": [
+      "response.Error(c, response.PARAM_ERROR, \"\")",
+      "return"
+    ]
+  },
+ "Error pt Handler": {
+    "prefix": "iferr普通",
+    "body": [
+      "if err != nil {",
+      "\tresponse.Error(c, response.ERROR, err.Error())",
+      "\treturn",
+      "}"
+    ]
+  },
+  "Error cx Handler": {
+    "prefix": "iferr查询",
+    "body": [
+      "if err != nil {",
+      "\tresponse.Error(c, response.RESULT, err.Error())",
+      "\treturn",
+      "}"
+    ]
+  },
+  "Success Handler": {
+    "prefix": "success",
+    "body": [
+      "response.Success(c, gin.H{})",
+      "return",
+    ]
+  }
+}

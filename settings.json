@@ -1,0 +1,160 @@
+{
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    "workbench.colorTheme": "Monokai",
+    "editor.tokenColorCustomizations": {
+        "[Monokai]": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "source.go entity.name.type",
+                        "source.go entity.name.class",
+                        "source.go entity.name.namespace",
+                        "source.go entity.name.scope-resolution"
+                    ],
+                    "settings": {
+                        "fontStyle": ""
+                    }
+                }
+            ]
+        }
+    },
+    "editor.fontLigatures": false,
+    "editor.lineHeight": 1.5,
+    "editor.foldingHighlight": false,
+    "workbench.iconTheme": "vscode-icons",
+    "editor.unicodeHighlight.allowedCharacters": {
+        "：": true
+    },
+    "security.workspace.trust.untrustedFiles": "open",
+    "go.toolsManagement.autoUpdate": true,
+    "emmet.triggerExpansionOnTab": true,
+    "explorer.confirmDelete": false,
+    "vsicons.dontShowNewVersionMessage": true,
+    "go.alternateTools": {
+        "go": "/usr/local/go/bin/go"
+    },
+    "editor.quickSuggestions": {
+        "strings": "true"
+    },
+    "editor.suggest.showWords": true,
+    "workbench.colorCustomizations": {
+        "[Monokai]": {
+            "tree.indentGuidesStroke": "#808080",
+            "tree.inactiveIndentGuidesStroke": "#505050"
+        }
+    },
+    "code-runner.executorMap": {
+        "javascript": "node",
+        "java": "cd $dir && javac $fileName && java $fileNameWithoutExt",
+        "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "zig": "zig run",
+        "cpp": "cd $dir && g++ $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "objective-c": "cd $dir && gcc -framework Cocoa $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "php": "php",
+        "python": "python -u",
+        "perl": "perl",
+        "perl6": "perl6",
+        "ruby": "ruby",
+        "go": "go run",
+        "lua": "lua",
+        "groovy": "groovy",
+        "powershell": "powershell -ExecutionPolicy ByPass -File",
+        "bat": "cmd /c",
+        "shellscript": "bash",
+        "fsharp": "fsi",
+        "csharp": "scriptcs",
+        "vbscript": "cscript //Nologo",
+        "typescript": "ts-node",
+        "coffeescript": "coffee",
+        "scala": "scala",
+        "swift": "swift",
+        "julia": "julia",
+        "crystal": "crystal",
+        "ocaml": "ocaml",
+        "r": "Rscript",
+        "applescript": "osascript",
+        "clojure": "lein exec",
+        "haxe": "haxe --cwd $dirWithoutTrailingSlash --run $fileNameWithoutExt",
+        "rust": "cd $dir && rustc $fileName && $dir$fileNameWithoutExt",
+        "racket": "racket",
+        "scheme": "csi -script",
+        "ahk": "autohotkey",
+        "autoit": "autoit3",
+        "dart": "dart",
+        "pascal": "cd $dir && fpc $fileName && $dir$fileNameWithoutExt",
+        "d": "cd $dir && dmd $fileName && $dir$fileNameWithoutExt",
+        "haskell": "runghc",
+        "nim": "nim compile --verbosity:0 --hints:off --run",
+        "lisp": "sbcl --script",
+        "kit": "kitc --run",
+        "v": "v run",
+        "sass": "sass --style expanded",
+        "scss": "scss --style expanded",
+        "less": "cd $dir && lessc $fileName $fileNameWithoutExt.css",
+        "FortranFreeForm": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "fortran-modern": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "fortran_fixed-form": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "fortran": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "sml": "cd $dir && sml $fileName",
+        "mojo": "mojo run",
+        "erlang": "escript",
+        "spwn": "spwn build",
+        "pkl": "cd $dir && pkl eval -f yaml $fileName -o $fileNameWithoutExt.yaml",
+        "gleam": "gleam run -m $fileNameWithoutExt"
+    },
+    "[vue]": {
+        "editor.defaultFormatter": "Vue.volar"
+    },
+    "editor.fontVariations": false,
+    "editor.fontFamily": "Google Sans Code",
+    "security.allowedUNCHosts": [
+        "wsl.localhost"
+    ],
+    "emmet.useInlineCompletions": true,
+    "workbench.settings.applyToAllProfiles": [
+        "emmet.useInlineCompletions"
+    ],
+    "files.autoSave": "onFocusChange",
+    "files.autoSaveDelay": 1,
+    "remote.autoForwardPortsSource": "hybrid",
+    "editor.formatOnSave": true,
+    "[go]": {
+        "files.eol": "\n",
+        "editor.formatOnSave": true,
+        "editor.insertSpaces": false,
+        "editor.tabSize": 4
+    },
+    "workbench.editor.enablePreview": false,
+    "editor.hover.showLongLineWarning": false,
+    "explorer.compactFolders": false,
+    "workbench.tree.indent": 18,
+    "workbench.tree.renderIndentGuides": "always",
+    "workbench.tree.expandMode": "doubleClick",
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.list.openMode": "doubleClick",
+    "workbench.list.horizontalScrolling": true,
+    "explorer.autoReveal": true,
+    "explorer.sortOrder": "default",
+    "claudeCode.environmentVariables": [
+        {
+            "name": "ANTHROPIC_AUTH_TOKEN",
+            "value": "REDACTED_SET_LOCALLY"
+        },
+        {
+            "name": "ANTHROPIC_BASE_URL",
+            "value": "https://xc.lifesecretary.com:8000"
+        },
+        {
+            "name": "ANTHROPIC_MODEL",
+            "value": "claude-opus-4-7"
+        },
+        {
+            "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL",
+            "value": "claude-opus-4-7"
+        }
+    ],
+    "claudeCode.preferredLocation": "panel",
+    "gitlens.ai.azure.url": "",
+    "vue-helper.framework": "element-plus",
+    "workbench.startupEditor": "none"
+}
